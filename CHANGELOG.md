@@ -1,6 +1,9 @@
 # Changelog
 
 
+## 2026-12-21, dated additions after the v1.0.0 tag (the tag was not moved)
+- CLAIMS.md, the NFO's plain-text twin (`release/1.0.0/VCC-004-Pin-0-1.0.0.utf8.txt`) and `release/1.0.0/SHA256SUMS.txt`, so this release meets The VCC Standard. The NFO and source at the tag are unchanged.
+
 ## VCC-004 1.0.0 (2026-12-21)
 The VCC edition. Engine is Pin 0 1.1.1, byte for byte (host v0.14.0, registry, briefs, rules text).
 - Chat page in the VCC look: dark ground, green and amber accents, bundled OFL fonts (no outside requests; the page's Content-Security-Policy adds `font-src 'self'`).
