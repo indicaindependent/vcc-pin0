@@ -6,6 +6,8 @@ This is the VCC edition of Pin 0. The engine is Pin 0 1.2.1 by the same author, 
 
 Release groups of old met up on IRC. Our home is the VCC discord.
 
+This edition stays at 1.1.2. Pin 0 continues as an Indica Independent Media release: [Pin 0 1.3.0](https://github.com/indicaindependent/pin0/releases/tag/v1.3.0) adds a Build an app add-on and a front door.
+
 A private, local AI assistant with **six expert chambers**, one front door, and a safety hand that holds risky requests. It runs on your own Linux box with one NVIDIA GPU, with no cloud and no API keys.
 
 You type a message into a small web page. Pin 0 reads the clock, decides which chamber should answer (or none), and holds anything that asks to delete, overwrite, publish, spend or change access. Fact chambers quote their sourced briefs line by line instead of making things up. Creative chambers write.
