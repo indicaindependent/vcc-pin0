@@ -6,7 +6,7 @@ This is the VCC edition of Pin 0. The engine is Pin 0 1.2.1 by the same author, 
 
 Release groups of old met up on IRC. Our home is the VCC discord.
 
-This edition stays at 1.1.2. Pin 0 continues as an Indica Independent Media release: [Pin 0 1.5.2](https://github.com/indicaindependent/pin0/releases/tag/v1.5.2) adds a real app builder (describe an app, Pin 0 builds and publishes it, then change it by chat), a front door and one-step PC setup.
+This edition stays at 1.1.2. Pin 0 continues as an Indica Independent Media release: [Pin 0 1.5.3](https://github.com/indicaindependent/pin0/releases/tag/v1.5.3) adds a real app builder (describe an app, Pin 0 builds and publishes it, then change it by chat), a front door and one-step PC setup.
 
 A private, local AI assistant with **six expert chambers**, one front door, and a safety hand that holds risky requests. It runs on your own Linux box with one NVIDIA GPU, with no cloud and no API keys.
 
