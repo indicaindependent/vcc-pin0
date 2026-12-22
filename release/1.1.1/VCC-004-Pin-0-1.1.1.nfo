@@ -1,0 +1,50 @@
+ ÛÛป   ÛÛป ÛÛÛÛÛÛป ÛÛÛÛÛÛป        ฐฑฒ  OPEN SOURCE . OPEN MINDS  ฒฑฐ
+ ÛÛบ   ÛÛบÛÛษออออผÛÛษออออผ
+ ÛÛบ   ÛÛบÛÛบ     ÛÛบ             VCC on discord presents
+ ศÛÛป ÛÛษผÛÛบ     ÛÛบ
+  ศÛÛÛÛษผ ศÛÛÛÛÛÛปศÛÛÛÛÛÛป        VCC-004 / PIN 0 1.1.1
+   ศอออผ   ศอออออผ ศอออออผ        Swap the six.                
+ออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+ออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+RELEASE ...... VCC-004 / Pin 0 1.1.1 / released 2026-12-22 ET.
+              A private, local AI assistant: six expert chambers, one front
+              door, and a hand that holds risky requests. Runs on your own
+              Linux machine with one GPU. Licence Apache-2.0.
+              1.1.1: cosmetic fixes to the Assemble panel and two warnings.
+              Source: github.com/indicaindependent/vcc-pin0, tag v1.1.1
+              Source-only release: nothing is compiled or packed.
+              Engine: Pin 0 1.2.1 by the same author, unchanged.
+ออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+PURPOSE ...... For people who want an assistant that lives on their own box.
+              Since 1.1.0: swap the six. Chambers come as packs, six to a
+              magazine, and two magazines ship: the original six and a
+              software team (architect, designer, full-stack, reverse
+              engineering, QA, security and release). Check, install,
+              self-test, switch and roll back from the box or from the
+              Assemble panel on the page. Every change needs your passphrase.
+ออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+INSTALL ...... Needs: Linux, one NVIDIA GPU, Python 3, git.
+              Install: clone the repo, run scripts/install.sh (it fetches
+              llama.cpp and the two model files and checks their sha256).
+              Run: scripts/start.sh, then open the page from your own computer.
+              Swap chambers: docs/CHAMBER-PACKS.md. Full steps: docs/INSTALL.md.
+ออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+CLAIMS ....... Routing and gates are Pin 0 1.2.1's, byte for byte. Measured
+              2026-12-21: unit suite 47/47, regression 151/167 (1.1.1 scored
+              the same that night), every gate row held, magazine self-tests
+              42/42 and 41/42. The panel's buttons were not click-tested.
+              Known limits: docs/KNOWN-LIMITS.md. Full table: CLAIMS.md.
+ออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+SECURITY ..... Report privately: the repository's Security tab, "Report a
+              vulnerability". The page binds to your machine and an allow-list
+              you set. Chat runs no actions and risky requests are held;
+              chamber swaps need your passphrase. No telemetry. Fonts and
+              models stay on your machine.
+ออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+THANKS ....... llama.cpp, gpt-oss-20b, EmbeddingGemma, and the open fonts
+              Fraunces, Atkinson Hyperlegible Next and JetBrains Mono (OFL).
+ออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+      Release groups of old met up on IRC. Our home is the VCC discord.
+
+                       no gatekeeping . no course to buy
+                              VCC // ship it again
