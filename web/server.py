@@ -102,7 +102,7 @@ HTML=b'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
 <label for="an">Set name</label><input id="an" autocomplete="off" pattern="[a-z0-9][a-z0-9-]{0,39}" placeholder="lowercase-and-dashes">
 <label for="ap">Passphrase (asked again for every change)</label><input id="ap" type="password" autocomplete="current-password">
 <div class="row wrapb"><button id="ai" type="button">Install</button><button id="as" type="button">Self-test</button><button id="aw" type="button">Switch</button><button id="ar" type="button" class="ghost">Roll back</button></div>
-<pre id="ao"></pre></section></main><footer><span>VCC-004 1.1.1</span><span>OPEN SOURCE . OPEN MINDS</span><span>Chat runs no actions. Risky requests are held. Chamber swaps need your passphrase.</span></footer></div><script src="/app.js"></script></body></html>'''
+<pre id="ao"></pre></section></main><footer><span>VCC-004 1.1.2</span><span>OPEN SOURCE . OPEN MINDS</span><span>Chat runs no actions. Risky requests are held. Chamber swaps need your passphrase.</span></footer></div><script src="/app.js"></script></body></html>'''
 CSS=b'''@font-face{font-family:Fraunces;src:url(/static/fonts/fraunces-600.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:Atkinson;src:url(/static/fonts/atkinson-next-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Atkinson;src:url(/static/fonts/atkinson-next-700.woff2) format("woff2");font-weight:700;font-display:swap}
@@ -284,7 +284,7 @@ class H(BaseHTTPRequestHandler):
                     except subprocess.TimeoutExpired: out='Self-test timed out.'; code=124; eb=0
                 finally:
                     ASMBUSY['on']=False; M['last']=time.time()
-                log('asm_selftest',ip,'%s rc=%d stderr_bytes=%d'%(name,code,eb))   # byte count only, never content (D5); return self.jsend(200,{'pass':code==0,'out':out[-4000:]})
+                log('asm_selftest',ip,'%s rc=%d stderr_bytes=%d'%(name,code,eb)); return self.jsend(200,{'pass':code==0,'out':out[-4000:]})   # byte count only, never content (D5)
             try: msg=ASM.do_switch(name) if op=='switch' else ASM.do_rollback()
             except ASM.Refused as e: log('asm_'+op,ip,'refused'); return self.jsend(400,{'error':str(e)})
             unload('assemble_'+op); M['host']=None

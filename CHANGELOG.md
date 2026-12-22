@@ -1,5 +1,10 @@
 # Changelog
 
+## VCC-004 1.1.2 (2026-12-22)
+Release file: `release/1.1.2/` (NFO in CP437, plain-text twin, SHA256SUMS).
+The VCC edition of Pin 0 1.2.2. One fix; routing, gates, registry, briefs and magazines unchanged.
+- **Fix:** in 1.1.1 the Assemble panel's Self-test button got no reply: an edit to the log line had put the reply inside a code comment. The self-test itself and the box tool (`scripts/assemble.py selftest NAME --reuse`) were not affected. Smoke-tested both ways (a passing and a failing set).
+
 ## VCC-004 1.1.1 (2026-12-22)
 Release file: `release/1.1.1/` (NFO in CP437, plain-text twin, SHA256SUMS).
 The VCC edition of Pin 0 1.2.1. Cosmetic fixes; routing, gates, registry, briefs and magazines unchanged.
