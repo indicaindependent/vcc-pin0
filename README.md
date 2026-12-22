@@ -1,8 +1,8 @@
 # Pin 0 . VCC-004
 
-**VCC-004 / Pin 0 1.0.0.** OPEN SOURCE . OPEN MINDS. Release file: [`release/1.0.0/VCC-004-Pin-0-1.0.0.nfo`](release/1.0.0/VCC-004-Pin-0-1.0.0.nfo) (CP437, read it in any NFO viewer).
+**VCC-004 / Pin 0 1.1.0.** OPEN SOURCE . OPEN MINDS. Release file: [`release/1.1.0/VCC-004-Pin-0-1.1.0.nfo`](release/1.1.0/VCC-004-Pin-0-1.1.0.nfo) (CP437, read it in any NFO viewer).
 
-This is the VCC edition of Pin 0. The engine is Pin 0 1.1.1 by the same author, unchanged: same chambers, same router, same gate. What's new is the chat page, which now uses the VCC look. The fonts (Fraunces, Atkinson Hyperlegible Next, JetBrains Mono, all OFL) are bundled in `web/static/fonts`, so the page still makes no outside requests. Every answer is labelled with its chamber, `HELD` or `NO CHAMBER`, using a shape and a word, never colour alone. A tie's "Also fits" offer becomes a button.
+This is the VCC edition of Pin 0. The engine is Pin 0 1.2.0 by the same author, unchanged: same router, same gate, and now swappable chambers (see "Swap the six" below). The chat page uses the VCC look. The fonts (Fraunces, Atkinson Hyperlegible Next, JetBrains Mono, all OFL) are bundled in `web/static/fonts`, so the page still makes no outside requests. Every answer is labelled with its chamber, `HELD` or `NO CHAMBER`, using a shape and a word, never colour alone. A tie's "Also fits" offer becomes a button.
 
 Release groups of old met up on IRC. Our home is the VCC discord.
 
@@ -29,6 +29,15 @@ message ──► chamber-edit refusal ──► action gate ──► date / sm
 | 06 | Security before you ship | advise | Prints sourced lines from its security brief |
 
 They are **examples**. Swap any of them for your own in [docs/ADD-A-CHAMBER.md](docs/ADD-A-CHAMBER.md).
+
+## Swap the six (chamber packs)
+Chambers come as packs, six to a magazine. Two magazines ship with Pin 0: `original-six` and `gunslinger-six` (a software team: architect, designer, full-stack engineer, reverse engineering and interoperability, QA and performance, security and release).
+```bash
+python3 scripts/assemble.py install magazines/gunslinger-six --name gunslinger-six
+python3 scripts/assemble.py selftest gunslinger-six      # its own test prompts, on your router
+python3 scripts/assemble.py switch gunslinger-six        # then restart the page; undo with: rollback
+```
+Details and the pack format: [docs/CHAMBER-PACKS.md](docs/CHAMBER-PACKS.md).
 
 ## What you need
 
