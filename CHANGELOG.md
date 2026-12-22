@@ -5,6 +5,7 @@ The VCC edition of Pin 0 1.2.0. Engine byte for byte (host v0.15.0, registry, br
 - **Swap the six:** chamber packs, two magazines (original-six, gunslinger-six), `scripts/assemble.py`, and the Assemble panel on the page in the VCC look (a card under the chat; risk shown as a triangle or dot plus the word; the CHECK flag is a square plus text, never colour alone).
 - **Measured 2026-12-21 on the target machine (Pin 0 1.2.0):** units 47/47; regression 151/167, identical to 1.1.1 run back to back (the 155/167 from 2026-12-20 came from an earlier model and server state); gate rows 31/31; switch 22/22; assemble 28/28; magazine self-tests 42/42 and 41/42; switch and roll back checked with live chat. The panel's buttons were not click-tested.
 - **Page only:** the footer now says chat runs no actions and chamber swaps need the passphrase. The panel's shape escapes are written so Python raises no SyntaxWarning (the IIM 1.2.0 page still warns; fixed there in 1.2.1).
+- **Known issues (cosmetic, fixed in 1.1.1):** the panel's self-test box shows the tool's raw stderr, including a Python `datetime.utcnow()` deprecation warning; the browser's native "Choose Files" button keeps its own styling. gunslinger-six scores 41/42 on its own self-test (one thermostat-traffic prompt routes to no chamber).
 - Release file: `release/1.1.0/` (NFO in CP437, plain-text twin, SHA256SUMS).
 
 
