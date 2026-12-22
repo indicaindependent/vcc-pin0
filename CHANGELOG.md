@@ -1,5 +1,10 @@
 # Changelog
 
+## VCC-004 1.1.1
+The VCC edition of Pin 0 1.2.1. Cosmetic fixes; routing, gates, registry, briefs and magazines unchanged.
+- `scripts/assemble.py` records its self-test time with a timezone-aware clock (no DeprecationWarning).
+- The panel's self-test box shows the result and any misses only, not the tool's raw error output.
+
 ## VCC-004 1.1.0 (2026-12-21)
 The VCC edition of Pin 0 1.2.0. Engine byte for byte (host v0.15.0, registry, briefs, scripts/assemble.py, magazines).
 - **Swap the six:** chamber packs, two magazines (original-six, gunslinger-six), `scripts/assemble.py`, and the Assemble panel on the page in the VCC look (a card under the chat; risk shown as a triangle or dot plus the word; the CHECK flag is a square plus text, never colour alone).
