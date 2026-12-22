@@ -1,9 +1,10 @@
 # Changelog
 
-## VCC-004 1.1.1
+## VCC-004 1.1.1 (2026-12-22)
+Release file: `release/1.1.1/` (NFO in CP437, plain-text twin, SHA256SUMS).
 The VCC edition of Pin 0 1.2.1. Cosmetic fixes; routing, gates, registry, briefs and magazines unchanged.
 - `scripts/assemble.py` records its self-test time with a timezone-aware clock (no DeprecationWarning).
-- The panel's self-test box shows the result and any misses only, not the tool's raw error output.
+- The panel's self-test box shows the result and any misses only, not the tool's raw error output. The page log records the self-test's exit code and the size of its error output in bytes, never the text.
 
 ## VCC-004 1.1.0 (2026-12-21)
 The VCC edition of Pin 0 1.2.0. Engine byte for byte (host v0.15.0, registry, briefs, scripts/assemble.py, magazines).

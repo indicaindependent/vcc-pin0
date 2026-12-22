@@ -1,4 +1,4 @@
-# Claims: Pin 0 1.1.0 (VCC-004), release 2026-12-21
+# Claims: Pin 0 1.1.1 (VCC-004), release 2026-12-22 (1.1.1 is cosmetic; the measurements below are from 1.1.0)
 Format: feature | status | tested on | evidence | limitation.
 
 | Feature | Status | Tested on | Evidence | Limitation |
